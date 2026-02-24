@@ -1,9 +1,15 @@
-qiskit>=1.0  # Via skill
-qiskit-aer
-numpy>=1.24
-scipy
-matplotlib
-plotly
-ipywidgets
-pytest
-openfermion  # Mock for molecules
+# Quantum Simulator Dashboard - Requirements
+
+# Core dependencies
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+
+# Streamlit web interface
+streamlit>=1.30.0
+
+# Testing
+pytest>=7.0.0
+
+# Optional: for development
+ipywidgets>=8.0.0
