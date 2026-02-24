@@ -1,0 +1,9 @@
+qiskit>=1.0  # Via skill
+qiskit-aer
+numpy>=1.24
+scipy
+matplotlib
+plotly
+ipywidgets
+pytest
+openfermion  # Mock for molecules

@@ -1,0 +1,9 @@
+[tool.poetry]
+name = "quantum-sim-dashboard"
+version = "0.1.0"
+
+[tool.poetry.dependencies]
+qiskit = "^1.0"
+numpy = "^1.24"
+plotly = "^5.0"
+ipywidgets = "^8.0"

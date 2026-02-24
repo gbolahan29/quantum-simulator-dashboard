@@ -1,0 +1,4 @@
+molecule,qubits,vqe_energy_ha,reference_energy_ha,absolute_error_ha,iterations,converged
+H2,2,-1.07179918,-1.13700000,0.06520082,100,False
+H2_stretched,2,-1.29999687,-0.95000000,0.34999687,100,False
+caffeine_proxy,4,-2.47166508,-3.50000000,1.02833492,100,False

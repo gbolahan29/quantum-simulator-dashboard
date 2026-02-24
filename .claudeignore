@@ -1,0 +1,16 @@
+# Outputs & temps
+outputs/
+*.png
+*.csv
+__pycache__/
+
+# Secrets (if any)
+.env
+*.key
+
+# IDE noise
+.vscode/
+.idea/
+
+# Large data
+data/large_molecules.h5

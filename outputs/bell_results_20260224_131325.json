@@ -1,0 +1,24 @@
+{
+  "algorithm": "bell",
+  "timestamp": "2026-02-24T13:13:25.391502",
+  "parameters": {
+    "n_qubits": 2,
+    "molecule": "H2",
+    "target": 0,
+    "depth": 3,
+    "shots": 100,
+    "noise": 0.0
+  },
+  "final_state": {
+    "probabilities": [
+      0.4999999999999999,
+      0.0,
+      0.0,
+      0.4999999999999999
+    ],
+    "measurement_counts": {
+      "3": 47,
+      "0": 53
+    }
+  }
+}

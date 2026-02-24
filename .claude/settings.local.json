@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd C:\\\\Users\\\\gamin\\\\OneDrive\\\\Desktop\\\\Quantum Simulator:*)",
+      "Bash(tail:*)",
+      "Bash(cd \"C:\\\\Users\\\\gamin\\\\OneDrive\\\\Desktop\\\\Quantum Simulator\" && python -m pytest tests/ -v --tb=short 2>&1)",
+      "Bash(head:*)",
+      "Bash(cd \"C:\\\\Users\\\\gamin\\\\OneDrive\\\\Desktop\\\\Quantum Simulator\" && python -m pytest tests/ -v --tb=line 2>&1)",
+      "Bash(cd \"C:\\\\Users\\\\gamin\\\\OneDrive\\\\Desktop\\\\Quantum Simulator\" && python src/dashboard.py --help 2>&1)",
+      "Bash(cd \"C:\\\\Users\\\\gamin\\\\OneDrive\\\\Desktop\\\\Quantum Simulator\" && python src/dashboard.py --algo bell --shots 100 2>&1)",
+      "Bash(cd \"C:\\\\Users\\\\gamin\\\\OneDrive\\\\Desktop\\\\Quantum Simulator\" && python src/dashboard.py --demo 2>&1)",
+      "Bash(cd \"C:\\\\Users\\\\gamin\\\\OneDrive\\\\Desktop\\\\Quantum Simulator\" && python src/dashboard.py --algo grover --qubits 3 --target 5 --shots 500 2>&1)",
+      "Bash(python:*)",
+      "Bash(cd \"C:\\\\Users\\\\gamin\\\\OneDrive\\\\Desktop\\\\Quantum Simulator\\\\outputs\" && ls -la widget*.png 2>&1)"
+    ]
+  }
+}
